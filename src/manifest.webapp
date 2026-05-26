@@ -1,0 +1,22 @@
+{
+  "appType": "APP",
+  "short_name": "HMIS Facility Registry",
+  "name": "HMIS Facility Registry",
+  "description": "App that integrates HMIS OU Management with Facility Registry",
+  "version": "1.0.0",
+  "launch_path": "index.html",
+  "default_locale": "en",
+  "activities": {
+    "dhis": {
+      "href": "*"
+    }
+  },
+  "icons": {
+    "48": "assets/img/fr-icon.png"
+  },
+  "manifest_generated_at": "Oct 14 2025",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "scope": "."
+}
